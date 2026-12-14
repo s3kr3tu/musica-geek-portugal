@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://musica-geek-portugal.vercel.app/sitemap.xml
