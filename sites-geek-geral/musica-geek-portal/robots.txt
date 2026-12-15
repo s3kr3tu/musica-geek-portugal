@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musica-geek-portal.vercel.app/sitemap.xml
