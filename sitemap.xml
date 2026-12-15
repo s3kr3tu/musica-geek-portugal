@@ -6,9 +6,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://musica-geek-portugal.vercel.app/images/skufi-artista-anirap-portugal.jpg</image:loc>
+      <image:loc>https://musica-geek-portugal.vercel.app/images/skufi-artista-musica-geek-portugal.jpg</image:loc>
       <image:title>Skufi</image:title>
-      <image:caption>Skufi, artista português de AniRap e música geek, em concerto</image:caption>
+      <image:caption>Skufi, artista português de música geek, em concerto</image:caption>
     </image:image>
   </url>
   <url><loc>https://musica-geek-portugal.vercel.app/#caneco</loc></url>
