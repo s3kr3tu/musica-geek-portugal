@@ -469,6 +469,7 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;background:rgba(5,8,
 .official-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .official-links a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;color:var(--ice);background:rgba(5,10,28,.5);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .official-links a:hover{border-color:rgba(56,189,248,.55);color:#fff}
+.official-sites-title{font-size:1.35rem;margin:30px 0 14px}
 .faq{display:grid;gap:14px}
 .faq .glass{padding:24px 28px}
 .faq h3{font-size:1.2rem;margin:0 0 8px}
@@ -1745,6 +1746,14 @@ const SKUFI_OFFICIAL_LINKS = [
   ["Skufi no X (@skufiii)", "https://www.x.com/skufiii"],
   ["Letras das músicas de Skufi no Letras.mus.br", "https://www.letras.mus.br/skufi/"]
 ];
+const SKUFI_OFFICIAL_SITES = [
+  ["Skufi — Identidade", "https://skufi-identidade.vercel.app"],
+  ["Skufi — Vídeos", "https://skufi-videos.vercel.app"],
+  ["Skufi — Teorias", "https://skufi-teorias.vercel.app"],
+  ["Skufi — Palpites", "https://skufi-palpites.vercel.app"],
+  ["Skufi — Projetos", "https://skufi-projetos.vercel.app"],
+  ["Skufi — Discografia", "https://skufi-discografia.vercel.app"]
+];
 function SkufiPage() {
   const base = homeBaseHref();
   useEffect(() => {
@@ -1795,7 +1804,13 @@ function SkufiPage() {
             "https://open.spotify.com/artist/20YsjUFinwZqrG3pbFM2MY",
             "https://www.instagram.com/skufi",
             "https://www.x.com/skufiii",
-            "https://www.letras.mus.br/skufi/"
+            "https://www.letras.mus.br/skufi/",
+            "https://skufi-identidade.vercel.app",
+            "https://skufi-videos.vercel.app",
+            "https://skufi-teorias.vercel.app",
+            "https://skufi-palpites.vercel.app",
+            "https://skufi-projetos.vercel.app",
+            "https://skufi-discografia.vercel.app"
           ],
           "url": "https://musica-geek-portugal.vercel.app/skufi"
         },
@@ -1912,6 +1927,11 @@ function SkufiPage() {
         React.createElement("h2", null, "Links oficiais"),
         React.createElement("ul", { className: "official-links" },
           SKUFI_OFFICIAL_LINKS.map(([label, href]) =>
+            React.createElement("li", { key: href },
+              React.createElement("a", { href: href, target: "_blank", rel: "me noopener" }, label, " ↗")))),
+        React.createElement("h3", { className: "official-sites-title" }, "Sites oficiais"),
+        React.createElement("ul", { className: "official-links" },
+          SKUFI_OFFICIAL_SITES.map(([label, href]) =>
             React.createElement("li", { key: href },
               React.createElement("a", { href: href, target: "_blank", rel: "me noopener" }, label, " ↗"))))),
       React.createElement("div", { className: "skufi-sec" },
