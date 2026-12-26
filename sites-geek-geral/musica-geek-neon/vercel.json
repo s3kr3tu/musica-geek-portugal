@@ -1,1 +1,325 @@
-{"cleanUrls": true}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/artista/gabriel-rodrigues",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/gabriza",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/henrique-mendonca",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/iron-master",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/ishida",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/kaito-rapper",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/kaji",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/lucas-art",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/m4rkim",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/mhrap",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/micael-rapper",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/mistery",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/neko",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/neow",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/nikmouu",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/novatroop",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/okabe",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pablo-matheuz",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/papyrus-da-batata",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pedro-alvez",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pejota10",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/rodrigo-zin",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/secondtime",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/shooter-sz",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/sting-raps",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/takeru",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/tauz",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/teaga",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/tk-raps",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/vmz",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/yondax",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/yuri-bl4ck",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/gabriel-rodrigues.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/gabriza.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/henrique-mendonca.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/iron-master.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/ishida.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/kaito-rapper.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/kaji.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/lucas-art.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/m4rkim.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/mhrap.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/micael-rapper.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/mistery.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/neko.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/neow.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/nikmouu.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/novatroop.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/okabe.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pablo-matheuz.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/papyrus-da-batata.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pedro-alvez.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/pejota10.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/rodrigo-zin.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/secondtime.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/shooter-sz.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/sting-raps.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/takeru.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/tauz.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/teaga.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/tk-raps.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/vmz.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/yondax.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/artista/yuri-bl4ck.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
