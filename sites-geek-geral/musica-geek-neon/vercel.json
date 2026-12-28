@@ -2,6 +2,21 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/artista/:slug*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/maior-artista-geek-portugal",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/maior-artista-geek-portugal.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/artista/gabriel-rodrigues",
       "destination": "/",
       "permanent": false
