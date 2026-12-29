@@ -11,40 +11,73 @@
 <meta property="og:url" content="https://musica-geek-neon.vercel.app/sobre.html"><meta property="og:image" content="https://musica-geek-neon.vercel.app/logo-ptl.svg">
 <meta property="og:locale" content="pt_PT"><meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#fdfcf9;color:#141414;font-family:'Source Serif 4',Georgia,serif}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
-.topo{background:#0a6e3c;color:#fff;font-family:Archivo,Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.topo .in{max-width:1120px;margin:auto;padding:7px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-header.mast{max-width:1120px;margin:auto;padding:26px 20px 14px;display:flex;align-items:center;gap:18px;border-bottom:4px double #141414}
-header.mast img{width:74px;height:74px;border-radius:12px}
-.mast h1{font-family:Archivo,Arial,sans-serif;font-size:52px;font-weight:900;letter-spacing:-.02em;margin:0;line-height:1}
-.mast h1 span{color:#0a6e3c}
-.mast p{margin:4px 0 0;font-style:italic;color:#444;font-size:16px}
-nav{max-width:1120px;margin:auto;padding:0 20px;border-bottom:1px solid #141414;font-family:Archivo,Arial,sans-serif}
-nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:10px 0;flex-wrap:wrap;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-nav a.ativo{color:#0a6e3c}
-main{max-width:1120px;margin:auto;padding:26px 20px 50px}
-.kicker{font-family:Archivo,Arial,sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#c8102e}
-.manchete{border-bottom:1px solid #d8d2c4;padding-bottom:24px;margin-bottom:24px}
-.manchete h2{font-family:Archivo,Arial,sans-serif;font-size:42px;line-height:1.08;margin:8px 0 10px;letter-spacing:-.015em}
-.lead{font-size:19px;line-height:1.5;color:#333;margin:0}
-.meta{font-family:Archivo,Arial,sans-serif;font-size:12.5px;color:#777;text-transform:uppercase;letter-spacing:.06em;margin-top:10px}
-.grelha{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 30px}
-.cartao{border-top:3px solid #141414;padding-top:12px}
-.cartao h3{font-family:Archivo,Arial,sans-serif;font-size:21px;line-height:1.2;margin:6px 0 8px}
-.cartao p{font-size:15.5px;line-height:1.5;color:#333;margin:0}
-h2.sec{font-family:Archivo,Arial,sans-serif;font-size:26px;border-bottom:3px solid #0a6e3c;padding-bottom:6px;margin:34px 0 20px;text-transform:uppercase;letter-spacing:.02em}
-article.corpo{max-width:760px}
-article.corpo h1{font-family:Archivo,Arial,sans-serif;font-size:40px;line-height:1.1;margin:8px 0 12px;letter-spacing:-.015em}
-article.corpo p{font-size:18px;line-height:1.65}
-.fonte{border:1px solid #d8d2c4;border-left:4px solid #0a6e3c;padding:12px 16px;font-size:15px;background:#fff;margin:26px 0}
-.tags{font-family:Archivo,Arial,sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#0a6e3c}
-footer{border-top:4px double #141414;max-width:1120px;margin:auto;padding:22px 20px 40px;font-size:14.5px;color:#444}
-footer .marca{font-family:Archivo,Arial,sans-serif;font-weight:900;font-size:22px;color:#141414}
-@media(max-width:760px){.grelha{grid-template-columns:1fr}.mast h1{font-size:38px}header.mast img{width:56px;height:56px}
-.manchete h2{font-size:30px}article.corpo h1{font-size:29px}nav ul{gap:16px;font-size:13px}}
+:root{--papel:#faf9f6;--tinta:#171512;--cinza:#5c574d;--linha:#e2ddd0;--verde:#0a6e3c;--vermelho:#c8102e}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:Archivo,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
+::selection{background:var(--verde);color:#fff}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+.topo{background:var(--tinta);color:#f2efe7;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.topo .in{max-width:1140px;margin:auto;padding:8px 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.topo .in span:first-child::before{content:"";display:inline-block;width:7px;height:7px;background:var(--vermelho);margin-right:9px;vertical-align:1px}
+header.mast{max-width:1140px;margin:auto;padding:34px 24px 22px;display:flex;align-items:center;gap:20px}
+header.mast img{width:68px;height:68px;border-radius:10px;flex:none}
+.mast h1{font-size:58px;font-weight:900;letter-spacing:-.03em;margin:0;line-height:.95}
+.mast h1 span{color:var(--verde)}
+.mast p{margin:7px 0 0;color:var(--cinza);font-size:15px;font-weight:500}
+nav{border-top:3px solid var(--tinta);border-bottom:1px solid var(--linha)}
+nav ul{max-width:1140px;margin:auto;list-style:none;display:flex;gap:34px;padding:0 24px}
+nav li a{display:block;padding:13px 0 11px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;border-bottom:3px solid transparent;margin-bottom:-1px}
+nav li a:hover{color:var(--verde)}
+nav a.ativo{color:var(--verde);border-bottom-color:var(--verde)}
+main{max-width:1140px;margin:auto;padding:8px 24px 64px}
+.kicker{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--verde)}
+.manchete{padding:38px 0 34px;border-bottom:1px solid var(--linha)}
+.manchete .kicker{color:var(--vermelho)}
+.manchete .kicker::before{content:"";display:inline-block;width:8px;height:8px;background:var(--vermelho);margin-right:10px}
+.manchete h2{font-size:clamp(34px,5.4vw,58px);font-weight:900;line-height:1.03;letter-spacing:-.022em;margin:14px 0 16px;max-width:21ch}
+.manchete h2 a:hover{color:var(--verde)}
+.lead{font-size:19px;line-height:1.55;color:#3d3a33;margin:0;max-width:64ch;font-weight:500}
+.meta{font-size:11.5px;font-weight:600;color:#8a8578;text-transform:uppercase;letter-spacing:.1em;margin-top:14px}
+h2.sec{display:flex;align-items:center;gap:16px;font-size:27px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin:46px 0 26px}
+h2.sec::before{content:"";width:11px;height:11px;background:var(--verde);flex:none}
+h2.sec::after{content:"";flex:1;border-top:1px solid var(--linha)}
+.grelha{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 34px}
+.cartao{border-top:2px solid var(--tinta);padding-top:15px}
+.cartao h3{font-size:20px;font-weight:800;line-height:1.24;letter-spacing:-.012em;margin:9px 0 9px}
+.cartao h3 a:hover{color:var(--verde)}
+.cartao p{font-size:15px;line-height:1.62;color:#4a463e;margin:0}
+article.corpo{max-width:720px;padding-top:34px}
+article.corpo h1{font-size:clamp(32px,4.6vw,47px);font-weight:900;line-height:1.08;letter-spacing:-.02em;margin:14px 0 18px}
+article.corpo .lead{font-size:20px;margin-bottom:8px}
+article.corpo p{font-size:17.5px;line-height:1.74;color:#26231e;margin:0 0 20px}
+article.corpo p a{color:var(--verde);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.fonte{background:#f1eee5;border-left:3px solid var(--verde);padding:15px 19px;font-size:14.5px;line-height:1.6;margin:32px 0}
+.fonte a{color:var(--verde);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tags{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--verde);border-top:1px solid var(--linha);padding-top:16px}
+footer{background:var(--tinta);color:#b8b3a6;padding:44px max(24px,calc((100% - 1140px)/2 + 24px)) 48px;font-size:14.5px;line-height:1.65}
+footer .marca{font-weight:900;font-size:31px;letter-spacing:-.025em;color:#fff;margin:0 0 12px}
+footer p{max-width:62ch;margin:0 0 14px}
+footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:920px){.grelha{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+.grelha{grid-template-columns:1fr;gap:30px}
+header.mast{padding:24px 20px 18px;gap:15px}
+header.mast img{width:52px;height:52px}
+.mast h1{font-size:40px}
+.mast p{font-size:13.5px}
+nav ul{gap:24px;padding:0 20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+main{padding:4px 20px 52px}
+.topo .in{padding:8px 20px}
+.manchete{padding:28px 0 26px}
+.lead{font-size:17.5px}
+h2.sec{font-size:22px;margin:38px 0 22px}
+article.corpo p{font-size:16.5px}
+}
 </style></head><body>
 <div class="topo"><div class="in"><span>Notícias de música de Portugal</span><span id="data-hoje"></span></div></div>
 <header class="mast"><a href="/"><img src="/logo-ptl.svg" alt="Logótipo PTL do PartyLuso"></a>
